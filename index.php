@@ -1,6 +1,21 @@
 <?php
 // TSD-4RT | I.K. | 13.10.2026.
+
+$dan = (int) date("N");
+$sat = (int) date("G");
+
+if ($dan >= 1 && $dan <= 5 && $sat >= 8 && $sat < 16) {
+    $poruka = "Otvoreno - radimo do 16:00";
+    $klasa = "otvoreno";
+} elseif ($dan == 6 && $sat >= 8 && $sat < 13) {
+    $poruka = "Otvoreno - radimo do 13:00";
+    $klasa = "otvoreno";
+} else {
+    $poruka = "Zatvoreno";
+    $klasa = "zatvoreno";
+}
 ?>
+
 
 <!DOCTYPE html>
 <html lang="hr">

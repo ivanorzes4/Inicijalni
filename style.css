@@ -1653,4 +1653,5 @@
            transition-duration: .01ms !important;
        }
    }
-   
+    .otvoreno { color: var(--green); }
+    .zatvoreno { color: gray; }
